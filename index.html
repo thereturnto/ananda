@@ -477,7 +477,7 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
 
 /* PRICING — 3 cards */
 .s-pay{background:var(--milk);}
-.pay-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:2.5rem;align-items:stretch;}
+.pay-grid-3{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:2.5rem;align-items:stretch;}
 .pay-card-3{display:flex;flex-direction:column;border:1px solid var(--border);background:var(--milk);overflow:hidden;transition:background 0.25s;}
 .pay-card-3:hover{background:var(--limewash);}
 .pay-card-3.active{border-color:var(--clay);}
@@ -736,12 +736,12 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <p class="casa-room-type">Queen bed · Shared bathroom</p>
           <p class="casa-room-desc">A bright and inviting shared suite with individual queen-size beds, offering each guest their own comfortable sleeping space within a beautiful, spacious room.<br><br>The suite features air conditioning and a private terrace, along with a shared bathroom with a generous double vanity and rain shower — designed to make sharing easy and comfortable.<br><br>A serene and welcoming option for guests who enjoy the connection of retreating together.</p>
           <div class="casa-pricing">
-            <div class="price-tier">
+            <div class="price-tier expired">
               <span class="price-tier-label">Black Friday</span>
               <span class="price-tier-amount founding">$3,333</span>
               <span class="price-tier-sub">per person</span>
             </div>
-            <div class="price-tier expired">
+            <div class="price-tier">
               <span class="price-tier-label">Regular</span>
               <span class="price-tier-amount">$4,444</span>
               <span class="price-tier-sub">per person</span>
@@ -778,12 +778,12 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <p class="r-view">Private canvas tent · Queen bed</p>
           <p class="r-desc">A private canvas tent for deep rest and reconnection with nature. Queen bed with luxury linen. Shared outdoor-style bathrooms with hot showers and flushing toilets nearby.</p>
           <div class="r-pricing">
-            <div class="r-price-tier">
+            <div class="r-price-tier expired">
               <span class="r-tier-label">Black Friday</span>
               <span class="r-tier-amount founding">$3,111</span>
               <span class="r-tier-sub">per person</span>
             </div>
-            <div class="r-price-tier expired">
+            <div class="r-price-tier">
               <span class="r-tier-label">Regular</span>
               <span class="r-tier-amount">$3,666</span>
               <span class="r-tier-sub">per person</span>
@@ -801,12 +801,12 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <p class="r-view">Two queen beds · Jungle setting</p>
           <p class="r-desc">A serene canvas tent for two individuals. Two queen beds with luxury linen set within a peaceful jungle environment. Shared nature-immersive bathrooms located nearby.</p>
           <div class="r-pricing">
-            <div class="r-price-tier">
+            <div class="r-price-tier expired">
               <span class="r-tier-label">Black Friday</span>
               <span class="r-tier-amount founding">$2,799</span>
               <span class="r-tier-sub">per person</span>
             </div>
-            <div class="r-price-tier expired">
+            <div class="r-price-tier">
               <span class="r-tier-label">Regular</span>
               <span class="r-tier-amount">$3,222</span>
               <span class="r-tier-sub">per person</span>
@@ -824,12 +824,12 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <p class="r-view">Two queen beds · Private ensuite</p>
           <p class="r-desc">An elevated canvas tent for two, with a private ensuite bathroom, hot shower and dry toilet. Two queen beds with luxury linen. A quiet, restorative jungle escape.</p>
           <div class="r-pricing">
-            <div class="r-price-tier">
+            <div class="r-price-tier expired">
               <span class="r-tier-label">Black Friday</span>
               <span class="r-tier-amount founding">$3,111</span>
               <span class="r-tier-sub">per person</span>
             </div>
-            <div class="r-price-tier expired">
+            <div class="r-price-tier">
               <span class="r-tier-label">Regular</span>
               <span class="r-tier-amount">$3,666</span>
               <span class="r-tier-sub">per person</span>
@@ -848,8 +848,8 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <p class="r-desc">A beachfront oasis of simplicity and cosy charm. Stargaze from your bed and fall asleep to the sound of rolling ocean waves. Two queen beds with luxury linen.</p>
           <div class="r-pricing">
             <div class="r-price-tier">
-              <span class="r-tier-label">Black Friday</span>
-              <span class="r-tier-amount founding">$2,222</span>
+              <span class="r-tier-label">Regular</span>
+              <span class="r-tier-amount">$2,222</span>
               <span class="r-tier-sub">per person</span>
             </div>
           </div>
@@ -1092,40 +1092,20 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
 
     <div class="pay-intro-text">
       <p class="body">Choose the pathway that feels aligned.</p>
-      <p class="body">Black Friday pricing is now open across every room and tent.</p>
     </div>
 
     <div class="pay-grid-3">
 
-      <!-- CARD 1: FOUNDING CIRCLE -->
+      <!-- CARD 2: GENERAL REGISTRATION -->
       <div class="pay-card-3 active">
         <div class="pay-card-top">
           <span class="pay-badge">Now Open</span>
-          <p class="pay-name-3">Black Friday</p>
-          <p class="pay-tagline">Our lowest rates of the year.</p>
-        </div>
-        <div class="pay-card-mid">
-          <p class="pay-from-label">Starting at</p>
-          <p class="pay-price-big"><em>$2,799</em></p>
-          <p class="pay-regular-note">Save $423+ · Regularly from $3,222</p>
-        </div>
-        <div class="pay-card-bot">
-          <p class="pay-detail">$1,000 deposit to reserve your place</p>
-          <p class="pay-detail">Final balance due December 1</p>
-          <button class="pay-cta-3" onclick="openModal()">Reserve Your Place →</button>
-        </div>
-      </div>
-
-      <!-- CARD 2: GENERAL REGISTRATION -->
-      <div class="pay-card-3">
-        <div class="pay-card-top">
-          <span class="pay-badge pay-badge-muted">Regular Pricing</span>
           <p class="pay-name-3">General Registration</p>
           <p class="pay-tagline">&nbsp;</p>
         </div>
         <div class="pay-card-mid">
           <p class="pay-from-label">Starting at</p>
-          <p class="pay-price-big">$3,222</p>
+          <p class="pay-price-big">$2,222</p>
           <p class="pay-regular-note">&nbsp;</p>
         </div>
         <div class="pay-card-bot">
@@ -1270,7 +1250,7 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
     <h2 class="ttl">This fills <em>quietly.</em></h2>
     <p class="body">We keep this retreat intentionally small. When it fills, it fills — we do not add spots. If you feel the call, trust it.</p>
     <div class="price-row">
-      <div class="pc"><p class="pc-label">Black Friday Sale</p><p class="pc-val sm">Open now</p></div>
+      <div class="pc"><p class="pc-label">General Registration</p><p class="pc-val sm">Open now</p></div>
       <div class="pc"><p class="pc-label">Deposit</p><p class="pc-val">$1,000</p></div>
       <div class="pc"><p class="pc-label">Dates</p><p class="pc-val sm">Feb 18–23</p></div>
     </div>
@@ -1325,8 +1305,8 @@ footer{background:var(--lagoon-dark);padding:3.5rem;text-align:center;}
           <div class="fg"><label class="fl">Email</label><input class="fi" id="fe" type="email" placeholder="your@email.com"/></div>
           <div class="fg"><label class="fl">Phone (optional)</label><input class="fi" id="fp" type="tel" placeholder="+1 000 000 0000"/></div>
         </div>
-        <div class="fg"><label class="fl">Pricing Tier</label><select class="fi" id="ft" onchange="applyTier()"><option value="">Select tier</option><option>Black Friday Sale</option><option>Scholarship Application</option></select></div>
-        <div class="fg"><label class="fl">Room Preference</label><select class="fi" id="fr"><option value="">Select a room</option><option>The Shared Queen Suite — Individual queen beds · $3,333 pp</option><option>Solo Ithaca Sanctuary — Shared bathrooms · $3,111 pp</option><option>Shared Ithaca Sanctuary — Shared bathrooms · $2,799 pp</option><option>Ithaca Sanctuary — Private ensuite bathroom · $3,111 pp</option><option>Shared Bell Tent — Beachfront · $2,222 pp</option></select></div>
+        <div class="fg"><label class="fl">Pricing Tier</label><select class="fi" id="ft" onchange="applyTier()"><option value="">Select tier</option><option>General Registration</option><option>Scholarship Application</option></select></div>
+        <div class="fg"><label class="fl">Room Preference</label><select class="fi" id="fr"><option value="">Select a room</option><option>The Shared Queen Suite — Individual queen beds · $4,444 pp</option><option>Solo Ithaca Sanctuary — Shared bathrooms · $3,666 pp</option><option>Shared Ithaca Sanctuary — Shared bathrooms · $3,222 pp</option><option>Ithaca Sanctuary — Private ensuite bathroom · $3,666 pp</option><option>Shared Bell Tent — Beachfront · $2,222 pp</option></select></div>
         <div class="fg"><label class="fl">Meal Preference</label><select class="fi" id="fm"><option value="">Select</option><option>Vegetarian</option><option>Meat &amp; Fish (+$150)</option></select></div>
         <div class="fg"><label class="fl">Allergies or Dietary Needs</label><input class="fi" id="fd" type="text" placeholder="Any restrictions or requirements"/></div>
         
